@@ -99,3 +99,33 @@ resource "github_issue_labels" "issue_labels" {
     }
   }
 }
+
+# Replace with an actions policy resource once it lands in the official provider (https://github.com/integrations/terraform-provider-github/issues/3683)
+resource "restapi_object" "triage_action_policies" {
+  for_each = {
+    for name, repo in var.github_repositories : name => repo
+    if repo.visibility == "public" && repo.fork == null
+  }
+
+  path         = "/repos/${var.github_owner}/${github_repository.repository[each.key].name}/actions/policies"
+  id_attribute = "id"
+
+  ignore_server_additions = true
+
+  data = jsonencode({
+    name        = "Allow triage workflow"
+    enforcement = "active"
+    conditions = {
+      workflow_path = {
+        include = [".github/workflows/triage.yml"]
+        exclude = []
+      }
+    }
+    rules = [{
+      type = "restrict_action_events"
+      parameters = {
+        allowed_events = ["issues", "pull_request_target"]
+      }
+    }]
+  })
+}
