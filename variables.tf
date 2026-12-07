@@ -1,12 +1,12 @@
-variable "github_owner" {
-  description = "GitHub username that owns the repositories"
-  type        = string
-}
-
 variable "GITHUB_TOKEN" {
   description = "GitHub token used to authenticate with the GitHub API"
   type        = string
   sensitive   = true
+}
+
+variable "github_owner" {
+  description = "GitHub username that owns the repositories"
+  type        = string
 }
 
 variable "github_repositories" {
