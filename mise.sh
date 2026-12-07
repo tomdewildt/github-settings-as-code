@@ -1,2 +1,2 @@
 #!/bin/sh
-export GITHUB_TOKEN=$(gh auth token)
+export TF_VAR_GITHUB_TOKEN=$(gh auth token)

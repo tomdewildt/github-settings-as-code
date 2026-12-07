@@ -3,6 +3,12 @@ variable "github_owner" {
   type        = string
 }
 
+variable "GITHUB_TOKEN" {
+  description = "GitHub token used to authenticate with the GitHub API"
+  type        = string
+  sensitive   = true
+}
+
 variable "github_repositories" {
   description = "GitHub repositories to manage"
   type = map(object({
