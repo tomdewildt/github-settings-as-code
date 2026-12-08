@@ -162,6 +162,10 @@ github_repositories = {
     enable_secret_push_protection      = false
     enable_vulnerability_alerts        = false
   }
+  "opencode-formatter" = {
+    description = "OpenCode plugin that formats edited files with the project's formatter"
+    topics      = ["opencode", "opencode-plugin", "typescript", "bun", "formatter", "actions"]
+  }
   "opencode-lsp" = {
     description = "OpenCode plugin that adds language server diagnostics and code navigation"
     topics      = ["opencode", "opencode-plugin", "typescript", "bun", "lsp", "language-server", "actions"]
