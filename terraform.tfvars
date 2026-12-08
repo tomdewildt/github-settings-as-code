@@ -170,6 +170,10 @@ github_repositories = {
     description = "OpenCode plugin that formats edited files with the project's formatter"
     topics      = ["opencode", "opencode-plugin", "typescript", "bun", "formatter", "actions"]
   }
+  "opencode-language-rules" = {
+    description = "OpenCode plugin that adds a language's rules document on the first read or edit per session"
+    topics      = ["opencode", "opencode-plugin", "typescript", "bun", "actions"]
+  }
   "opencode-lsp" = {
     description = "OpenCode plugin that adds language server diagnostics and code navigation"
     topics      = ["opencode", "opencode-plugin", "typescript", "bun", "lsp", "language-server", "actions"]
