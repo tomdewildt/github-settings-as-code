@@ -162,6 +162,10 @@ github_repositories = {
     enable_secret_push_protection      = false
     enable_vulnerability_alerts        = false
   }
+  "opencode-file-length" = {
+    description = "OpenCode plugin that warns after an edit when a file exceeds the line limit"
+    topics      = ["opencode", "opencode-plugin", "typescript", "bun", "actions"]
+  }
   "opencode-formatter" = {
     description = "OpenCode plugin that formats edited files with the project's formatter"
     topics      = ["opencode", "opencode-plugin", "typescript", "bun", "formatter", "actions"]
