@@ -150,7 +150,7 @@ github_repositories = {
     topics      = ["opentelemetry", "observability", "tracing", "metrics", "nextjs", "python", "postgres", "redis", "actions"]
   }
   "opencode-anthropic-auth" = {
-    description = "Fork of ex-machina-co/opencode-anthropic-auth with the request body limit raised to 32 MiB"
+    description = "Fork of ex-machina-co/opencode-anthropic-auth with token refresh retries after network failures"
     topics      = ["opencode", "plugin", "anthropic", "oauth", "fork"]
     fork = {
       owner      = "ex-machina-co"
